@@ -171,3 +171,47 @@ KIIT University
 Product Management | Business Analysis
 
 Developed as part of the AntBox Product Intern Assignment.
+
+
+---
+
+## Assignment Deliverables
+
+| Section | Documentation |
+|---|---|
+| A. User Research | [View User Research](01_user_research.md) |
+| B. Competitive Teardown | [View Competitive Analysis](02_competitive_teardown.md) |
+| C. PRD and Product Strategy | [View Product Strategy](03_prd_and_strategy.md) |
+| D. Interactive Prototype | [Launch TrustFlow AI](https://trustflow-ai.pallavikar1111.workers.dev) |
+| E. Metrics and Experiment | [View Metrics and Experiment](05_metrics_and_experiment.md) |
+
+## Supporting Evidence
+
+[View Competitive Testing Documents and Prototype Screenshots](assets/)
+
+## Stretch Goals Addressed
+
+- Two additional AI failure-handling scenarios.
+- Staged rollout strategy: Shadow Mode, Assisted Mode and Selective Auto-Approve.
+
+## Transparency and Limitations
+
+- The prototype uses fictional data and simulated AI functionality.
+- User research includes three written participant responses and falls below the required survey sample size.
+- Competitive testing evidence includes written response documents and available screenshots.
+- Equivalent testing coverage across both competitors has not been fully established.
+- Proposed success metrics and rollout thresholds are not measured results.
+- The prototype is intended for product demonstration, not production financial processing.
+
+## Quick Access
+
+**Live Prototype:**  
+https://trustflow-ai.pallavikar1111.workers.dev
+
+**GitHub Repository:**  
+https://github.com/pallavikar1111-me/trustflow-ai
+
+---
+
+Prepared by Pallavi Kar  
+AntBox Product Intern Assignment
